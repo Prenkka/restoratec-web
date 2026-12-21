@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+# Páginas privadas o de demostración (restaurante ficticio): no se indexan
+Disallow: /ejemplo
+Disallow: /panel
+Disallow: /login
+Disallow: /admin
+
+Sitemap: https://restoratec.com/sitemap.xml
